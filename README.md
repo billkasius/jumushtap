@@ -122,8 +122,7 @@ job-board-app/
     │   ├── utils/
     │   │   ├── api.js        # API вызовы
     │   │   └── storage.js    # localStorage
-    │   ├── styles/
-    │   │   └── App.css       # Стили
+    │   ├── App.css           # Стили
     │   ├── App.jsx           # Главный компонент
     │   └── main.jsx          # Entry point
     ├── index.html
