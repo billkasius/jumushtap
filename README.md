@@ -2,9 +2,14 @@
 
 Профессиональный веб-проект на React + FastAPI + SQLite для поиска и публикации вакансий.
 
+<img width="1899" height="1037" alt="image" src="https://github.com/user-attachments/assets/9ae8e2fa-8b6c-48c6-ae1e-94ceb7582664" />
+<img width="1899" height="1037" alt="image" src="https://github.com/user-attachments/assets/62e1f308-917f-4e7c-9ae2-cd3a85810721" />
+
+
 ## Выполнение всех требований проекта
 
 ### React Концепции
+
 
 #### 1. Components & Web Structure
 Приложение разделено на **7 логически значимых компонентов**:
